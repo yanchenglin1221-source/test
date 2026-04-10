@@ -11,3 +11,7 @@ git存檔
 -
 - git commit -m "檔名"
 ---
+檔案回復
+-
+- git reset
+---
