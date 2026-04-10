@@ -10,4 +10,7 @@ git 切換分支
 -
 - git switch "名稱"
 ---
-
+git 檢視已創建分支
+-
+- git branch
+---
